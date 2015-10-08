@@ -4,7 +4,7 @@ The current plan is for code workstation to be a free open source Linux applicat
 
 ### [License](https://github.com/lrickard/CodeWorkstation/wiki/License)
 
-Libraries
+### [Libraries](https://github.com/lrickard/CodeWorkstation/wiki/Libraries)
 
 Code Documentation and API
 

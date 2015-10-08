@@ -1,0 +1,1 @@
+We are currently only using [PyQt](https://riverbankcomputing.com/software/pyqt/intro). It does pretty much everything we need.

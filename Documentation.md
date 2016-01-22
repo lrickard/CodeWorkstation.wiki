@@ -1,1 +1,2 @@
-## [Project Proposal] (https://github.com/lrickard/CodeWorkstation/blob/master/Docs/ProjectProposal.pdf)
+### [Project Proposal] (https://github.com/lrickard/CodeWorkstation/blob/master/Docs/ProjectProposal.pdf)
+### [Project Proposal] (https://github.com/lrickard/CodeWorkstation/blob/master/Docs/CodeWorkstationRequirementsAnalysisDocument.pdf)
